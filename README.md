@@ -1,1 +1,1 @@
-# foodster
+Omnifood is a responsive website for an AI-powered food subscription service, built with **HTML, CSS, and JavaScript**. It features a clean design, smooth navigation, and showcases modern front-end development skills.
